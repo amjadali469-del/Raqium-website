@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Raqium Tech | Technology Venture Studio</title>
-  <meta name="description" content="Raqium is an online technology venture studio architecting intelligent platforms across mobility, automated scheduling, and real-time API middleware." />
+  <title>Raqium Tech | Website, App and Platform Development, UK</title>
+  <meta name="description" content="Raqium Tech is a UK technology studio. We design and build websites, apps and platforms for businesses and founders, and run our own products, including MedDex." />
   <meta name="theme-color" content="#E5E8EB" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -277,6 +277,34 @@
     .foot ul { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; list-style: none; margin: 0; padding: 0; }
     .foot a { text-decoration: none; }
     .foot a:hover { color: var(--white); text-decoration: underline; }
+    /* Services, case study, process */
+    .on-light.grid-table th, .on-light.grid-table td { border-top-color: var(--line-l); }
+    .on-light.grid-table tr:last-child th, .on-light.grid-table tr:last-child td { border-bottom-color: var(--line-l); }
+    .on-light.grid-table thead th { color: var(--muted); }
+    .on-light.grid-table td.m { color: var(--blue); }
+    .sec-intro { align-items: end; row-gap: 1.25rem; }
+    .sec-intro .h-serif { grid-column: 1 / 8; }
+    .sec-intro .lede { grid-column: 9 / 13; }
+    @media (max-width: 860px) { .sec-intro .h-serif, .sec-intro .lede { grid-column: 1 / -1; } }
+    .kicker { margin: 0 0 1.25rem; font-family: var(--mono); font-size: .8125rem; letter-spacing: .04em; color: var(--teal); }
+    .dark .kicker { color: var(--mint); }
+    .cs-stats { display: grid; grid-template-columns: repeat(5, 1fr); margin: clamp(2.5rem, 5vw, 4rem) 0 0; border-top: 1px solid var(--line-d); }
+    .cs-stats > div { padding: 1.4rem 1rem 1.5rem 0; }
+    .cs-stats b { display: block; font-weight: 800; font-stretch: 112%; font-size: clamp(1.8rem, 3.6vw, 3rem); line-height: 1; letter-spacing: -0.02em; color: var(--mint); }
+    .cs-stats span { display: block; margin-top: .55rem; font-size: .88rem; max-width: 12rem; }
+    @media (max-width: 860px) { .cs-stats { grid-template-columns: repeat(2, 1fr); } .cs-stats > div { border-top: 1px solid var(--line-d); } .cs-stats > div:first-child { border-top: 0; } }
+    .cs-body { margin-top: clamp(2rem, 4vw, 3rem); row-gap: 2rem; }
+    .cs-body .cs-text { grid-column: 1 / 6; }
+    .cs-body .cs-text p { margin: 0 0 1rem; max-width: 30rem; }
+    .cs-body .cs-table { grid-column: 7 / 13; }
+    .cs-body .cs-table .grid-table { margin-top: 0; }
+    .cs-body .grid-table tbody th { width: 34%; font-size: 1rem; }
+    @media (max-width: 860px) { .cs-body .cs-text, .cs-body .cs-table { grid-column: 1 / -1; } }
+    .cs-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1.25rem 2rem; margin-top: 2rem; }
+    .dark .btn { background: var(--mint); border-color: var(--mint); color: var(--navy); }
+    .dark .btn:hover { background: var(--white); border-color: var(--white); }
+    .cs-note { margin: 2rem 0 0; font-family: var(--mono); font-size: .75rem; line-height: 1.6; max-width: 46rem; opacity: .8; }
+    .cs-quote { margin: 0 0 1.5rem; font-family: var(--serif); font-weight: 500; font-size: clamp(1.35rem, 2.2vw, 1.8rem); line-height: 1.2; }
   </style>
 </head>
 <body>
@@ -286,9 +314,9 @@
       <a class="brand" href="#top" aria-label="Raqium home"><img src="logo.png" alt="Raqium" width="640" height="198" /></a>
       <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
       <ul class="nav" id="nav">
-        <li><a href="#studio">Venture Studio</a></li>
-        <li><a href="#portfolio">Portfolio</a></li>
-        <li><a href="#technology">Core Technology</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#portfolio">Products</a></li>
         <li><a href="#leadership">Leadership</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -300,17 +328,105 @@
     <section class="hero" style="border-top:0">
       <div class="frame">
         <div class="hero-cols" aria-hidden="true"><span></span><span></span><span></span></div>
-        <h1>Building <span class="nb">High-Efficiency</span> Software &amp; <span class="nb">Zero-Trust</span> Marketplaces</h1>
-        <p class="hero-sub">Raqium is an online technology venture studio architecting intelligent platforms across mobility, automated scheduling, and real-time API middleware.</p>
+        <h1>Websites, apps and platforms, <span class="nb">engineered</span> to last</h1>
+        <p class="hero-sub">Raqium Tech is a UK technology studio. We design and build websites, apps and platforms for businesses and founders, and we run our own products, including MedDex, now in live beta.</p>
         <div class="hero-actions">
-          <a class="btn" href="#portfolio">Explore Our Portfolio</a>
-          <a class="link-u" href="#contact">Get in Touch</a>
+          <a class="btn" href="#contact">Start a project</a>
+          <a class="link-u" href="#work">See our work</a>
         </div>
         <div class="hero-data">
           <div><b>25+</b><span>Years of enterprise technology leadership</span></div>
-          <div><b>5</b><span>Core products in development</span></div>
-          <div><b>Zero-trust</b><span>Security architecture throughout</span></div>
+          <div><b>5</b><span>Own products, MedDex now in live beta</span></div>
+          <div><b>Zero-trust</b><span>Security designed in from day one</span></div>
         </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services" id="services">
+      <div class="frame inner sec-pad">
+        <div class="split sec-intro">
+          <h2 class="h-serif">Build with the studio behind MedDex</h2>
+          <p class="lede">We take on a small number of client projects, from a one-page site to a full platform. Every project is scoped and quoted individually, so you know what you are getting before we start.</p>
+        </div>
+        <table class="grid-table on-light">
+          <caption class="sr-only" style="position:absolute;left:-9999px">Services</caption>
+          <thead><tr><th>Service</th><th>What you get</th><th>Typical stack</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Website design and build</th><td>Fast, accessible marketing sites and landing pages that look like your business and are easy to update.</td><td class="m">Next.js, Tailwind CSS, Cloudflare</td></tr>
+            <tr><th scope="row">Web and mobile apps</th><td>From idea to launch: product design, build and release for iOS, Android and the web.</td><td class="m">React, Flutter, TypeScript</td></tr>
+            <tr><th scope="row">Booking and marketplace platforms</th><td>Scheduling, rentals and two-sided marketplaces with verified users and secure payments.</td><td class="m">Supabase, Stripe, identity checks</td></tr>
+            <tr><th scope="row">Backend, APIs and integrations</th><td>Databases, secure APIs and the connections between the tools your business already uses.</td><td class="m">PostgreSQL, REST, GraphQL, webhooks</td></tr>
+            <tr><th scope="row">AI and automation</th><td>AI features inside your product, and automation that removes repetitive manual work, with sensible human checks.</td><td class="m">Anthropic Claude, OpenAI</td></tr>
+            <tr><th scope="row">Quality engineering and testing</th><td>Test strategy, automation and release assurance from people who have done it in regulated industries.</td><td class="m">Vitest, Testing Library, CI</td></tr>
+            <tr><th scope="row">Product and delivery consulting</th><td>Product strategy, project and programme management and engineering leadership for founders and growing teams.</td><td class="m">Discovery, roadmaps, delivery</td></tr>
+          </tbody>
+        </table>
+        <div class="hero-actions" style="margin-top:2.5rem">
+          <a class="btn" href="#contact">Discuss your project</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work: MedDex case study -->
+    <section class="work dark" id="work">
+      <div class="frame inner sec-pad">
+        <p class="kicker">Case study · Live beta</p>
+        <div class="split sec-intro">
+          <h2 class="h-serif">MedDex: revision that checks its own work</h2>
+          <p class="lede">A study platform for UK medical, dental, pharmacy and optometry students. Designed, engineered and launched by Raqium Tech as product owner, designer and engineer.</p>
+        </div>
+        <div class="cs-stats">
+          <div><b>4</b><span>UK clinical degrees, one app</span></div>
+          <div><b>1,100+</b><span>exam questions in the built-in bank</span></div>
+          <div><b>12</b><span>answer types, all marked by the server</span></div>
+          <div><b>21</b><span>interactive AI patient stations</span></div>
+          <div><b>304</b><span>real published case reports to learn from</span></div>
+        </div>
+        <div class="split cs-body">
+          <div class="cs-text">
+            <p class="cs-quote">Practise on patients, not just flashcards.</p>
+            <p>Students drop in a lecture and get questions, cards and a cheat sheet, each labelled with its evidence. They then interview AI patients by voice, sit mock exams drawn from their own notes and study live with friends.</p>
+            <p>MedDex was built on the wards and in the clinics: our Lead Product Designer, a fourth-year student, led design and the beta programme alongside fellow dental and medical students.</p>
+            <div class="cs-actions">
+              <a class="btn" href="https://meddex-beta.pages.dev" target="_blank" rel="noopener">Try the beta</a>
+              <a class="link-u" href="#contact">Want something like this?</a>
+            </div>
+          </div>
+          <div class="cs-table">
+            <table class="grid-table">
+              <caption class="sr-only" style="position:absolute;left:-9999px">What we delivered</caption>
+              <tbody>
+                <tr><th scope="row">Product design</th><td>User research with students, flows, interface and a full design language.</td></tr>
+                <tr><th scope="row">App and web build</th><td>One product across phone and web, with live video study rooms.</td></tr>
+                <tr><th scope="row">AI with checks</th><td>AI-written content verified against sources, with clinician sign-off before anything is badged as verified.</td></tr>
+                <tr><th scope="row">Trust by design</th><td>Server-side marking and answer keys, private by default, data erased on request.</td></tr>
+                <tr><th scope="row">Beta programme</th><td>Structured testing with students and educators, with feedback shaping every release.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <p class="cs-note">Counts are from MedDex content as of 28 November 2026 and grow weekly. MedDex supports revision; it does not replace your course or clinical guidance.</p>
+      </div>
+    </section>
+
+    <!-- How we work -->
+    <section class="process" id="process">
+      <div class="frame inner sec-pad">
+        <div class="split sec-intro">
+          <h2 class="h-serif">How a project runs</h2>
+          <p class="lede">Enterprise discipline without the enterprise overhead: clear scope, regular demos and no surprises.</p>
+        </div>
+        <table class="grid-table on-light">
+          <caption class="sr-only" style="position:absolute;left:-9999px">Delivery process</caption>
+          <thead><tr><th>Step</th><th>What happens</th><th>You get</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">01 Discover</th><td>We learn your users, goals and constraints, and agree what success looks like.</td><td class="m">Scope, plan and fixed quote</td></tr>
+            <tr><th scope="row">02 Design</th><td>Flows and screens you can click through before any code is written.</td><td class="m">Approved prototype</td></tr>
+            <tr><th scope="row">03 Build</th><td>Short cycles with working demos and testing built in from the start.</td><td class="m">Regular demos, tested releases</td></tr>
+            <tr><th scope="row">04 Launch and support</th><td>Secure release, monitoring and a handover that leaves you in control.</td><td class="m">Live product and ongoing support</td></tr>
+          </tbody>
+        </table>
       </div>
     </section>
 
@@ -318,8 +434,8 @@
     <section class="studio dark" id="studio">
       <div class="frame inner sec-pad">
         <div class="split intro">
-          <h2 class="h-serif">Engineering solutions for complex operational deficits</h2>
-          <p class="lede">At Raqium, we build digital platforms that eliminate operational friction, automate high-value scheduling, and solve the trust deficit across fragmented markets. By combining enterprise-grade quality engineering with edge-computing architectures, we deliver high-margin, scalable software solutions.</p>
+          <h2 class="h-serif">A studio that builds its own platforms</h2>
+          <p class="lede">The studio that builds for clients also builds for itself. Our five products share one foundation of verified identity, trusted payments and zero-trust security, and clients get that same foundation from day one.</p>
         </div>
         <figure class="plan">
           <svg class="schematic schematic-desktop" viewBox="0 0 1200 604" role="img" aria-labelledby="sd-t" xmlns="http://www.w3.org/2000/svg">
@@ -475,8 +591,8 @@
     <section class="portfolio" id="portfolio">
       <div class="frame inner">
         <div class="split intro sec-pad" style="padding-bottom:clamp(2.5rem,5vw,4rem)">
-          <h2 class="h-sans">Portfolio</h2>
-          <p class="h-serif">Five platforms, each built to remove a costly point of friction in its market.</p>
+          <h2 class="h-sans">Products</h2>
+          <p class="h-serif">Five platforms we are building ourselves, each aimed at a costly point of friction in its market.</p>
         </div>
 
         <article class="product" id="truedrive">
@@ -670,7 +786,7 @@
         <h2 class="h-serif">Let’s build something remarkable</h2>
         <div class="split contact-grid">
           <div class="c-side">
-            <p class="sub">Interested in partnering, investing, or piloting our platforms? Tell us a little about your enquiry and our technology team will reply.</p>
+            <p class="sub">Have a project in mind, or interested in partnering, investing or piloting our platforms? Tell us a little about it and our team will reply.</p>
             <p class="loc">United Kingdom</p>
           </div>
           <div class="c-form">
@@ -688,6 +804,13 @@
                 <label for="nature">Nature of enquiry</label>
                 <select id="nature" name="nature" required aria-describedby="natureErr">
                   <option value="" selected disabled>Choose one</option>
+                  <option value="website">Website design</option>
+                  <option value="app">Web or mobile app</option>
+                  <option value="platform">Booking or marketplace platform</option>
+                  <option value="integration">Backend, APIs or integrations</option>
+                  <option value="ai">AI and automation</option>
+                  <option value="quality">Quality engineering and testing</option>
+                  <option value="consulting">Product or delivery consulting</option>
                   <option value="investing">Investing</option>
                   <option value="piloting">Piloting a platform</option>
                   <option value="partnering">Partnering</option>
@@ -746,9 +869,9 @@
     <div class="frame">
       <span>© 2026 Raqium Tech Ltd. All rights reserved.</span>
       <ul>
-        <li><a href="#studio">Venture Studio</a></li>
-        <li><a href="#portfolio">Portfolio</a></li>
-        <li><a href="#technology">Core Technology</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#portfolio">Products</a></li>
         <li><a href="#leadership">Leadership</a></li>
       </ul>
     </div>

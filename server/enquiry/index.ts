@@ -12,6 +12,13 @@ export const KINDS: Record<string, string> = {
   business: "Business or institution",
 };
 export const NATURES: Record<string, string> = {
+  website: "Website design",
+  app: "Web or mobile app",
+  platform: "Booking or marketplace platform",
+  integration: "Backend, APIs or integrations",
+  ai: "AI and automation",
+  quality: "Quality engineering and testing",
+  consulting: "Product or delivery consulting",
   investing: "Investing",
   piloting: "Piloting a platform",
   partnering: "Partnering",
