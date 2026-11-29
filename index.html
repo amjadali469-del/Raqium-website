@@ -305,6 +305,26 @@
     .dark .btn:hover { background: var(--white); border-color: var(--white); }
     .cs-note { margin: 2rem 0 0; font-family: var(--mono); font-size: .75rem; line-height: 1.6; max-width: 46rem; opacity: .8; }
     .cs-quote { margin: 0 0 1.5rem; font-family: var(--serif); font-weight: 500; font-size: clamp(1.35rem, 2.2vw, 1.8rem); line-height: 1.2; }
+    /* Provrica platform */
+    .platform { --plat-bg: var(--gray-2); background: var(--plat-bg); }
+    .plat-logo { display: block; height: clamp(2.8rem, 6vw, 4.4rem); width: auto; max-width: 100%; color: var(--navy); margin: 0 0 clamp(1.75rem, 4vw, 3rem); }
+    .platform .intro .h-serif { grid-column: 1 / 8; }
+    .platform .intro .lede { grid-column: 9 / 13; }
+    @media (max-width: 860px) { .platform .intro .h-serif, .platform .intro .lede { grid-column: 1 / -1; } }
+    .plat-body { margin-top: clamp(2.5rem, 5vw, 4rem); align-items: center; row-gap: 2rem; }
+    .plat-stack { grid-column: 1 / 6; }
+    .plat-svg { display: block; width: 100%; height: auto; max-width: 440px; overflow: visible; }
+    .plat-svg .lyr { animation: lift 4.5s ease-in-out infinite alternate; }
+    .plat-svg .l1 { --d: 0px; } .plat-svg .l2 { --d: -10px; } .plat-svg .l3 { --d: -20px; }
+    @keyframes lift { to { transform: translateY(var(--d)); } }
+    @media (prefers-reduced-motion: reduce) { .plat-svg .lyr { animation: none; } }
+    .plat-table { grid-column: 7 / 13; }
+    .plat-table .grid-table { margin-top: 0; }
+    .plat-table .grid-table tbody th { width: 34%; font-size: 1.05rem; }
+    .sw { display: inline-block; width: .8rem; height: .8rem; margin-right: .65rem; vertical-align: -.02em; }
+    .plat-foot { margin-top: clamp(2rem, 4vw, 3rem); display: flex; flex-wrap: wrap; align-items: center; gap: 1.25rem 2rem; }
+    .plat-note { margin: 1.75rem 0 0; font-family: var(--mono); font-size: .8125rem; color: var(--muted); }
+    @media (max-width: 860px) { .plat-stack, .plat-table { grid-column: 1 / -1; } .plat-svg { max-width: 300px; margin: 0 auto; } }
   </style>
 </head>
 <body>
@@ -316,6 +336,7 @@
       <ul class="nav" id="nav">
         <li><a href="#services">Services</a></li>
         <li><a href="#work">Work</a></li>
+        <li><a href="#provrica">Provrica</a></li>
         <li><a href="#portfolio">Products</a></li>
         <li><a href="#leadership">Leadership</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -371,7 +392,7 @@
     <!-- Work: MedDex case study -->
     <section class="work dark" id="work">
       <div class="frame inner sec-pad">
-        <p class="kicker">Case study · Live beta</p>
+        <p class="kicker">Case study · Live beta · Built on <a href="#provrica" style="color:inherit">Provrica</a></p>
         <div class="split sec-intro">
           <h2 class="h-serif">MedDex: revision that checks its own work</h2>
           <p class="lede">A study platform for UK medical, dental, pharmacy and optometry students. Designed, engineered and launched by Raqium Tech as product owner, designer and engineer.</p>
@@ -410,6 +431,37 @@
       </div>
     </section>
 
+    <!-- Provrica platform -->
+    <section class="platform" id="provrica">
+      <div class="frame inner sec-pad">
+        <p class="kicker">The platform · Built by Raqium Tech</p>
+        <svg class="plat-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 511.7 100" role="img" aria-label="Provrica"><title>Provrica</title><g><polygon points="8,70 50,46 92,70 50,94" fill="#0F52BA" stroke="var(--plat-bg,#D6DBE1)" stroke-width="4" stroke-linejoin="round"/><polygon points="8,52 50,28 92,52 50,76" fill="#00A896" stroke="var(--plat-bg,#D6DBE1)" stroke-width="4" stroke-linejoin="round"/><polygon points="8,34 50,10 92,34 50,58" fill="#00E5A3" stroke="var(--plat-bg,#D6DBE1)" stroke-width="4" stroke-linejoin="round"/></g><g transform="translate(132.0 71.5)"><g fill="currentColor"><path transform="translate(0.00 0) scale(0.02891 -0.02891)" d="M155 0H290V604H667C958 604 1152 777 1152 1047C1152 1317 963 1490 673 1490H155ZM290 726V1368H669C881 1368 1018 1244 1018 1047C1018 851 881 726 669 726Z"/><path transform="translate(49.18 0) scale(0.02891 -0.02891)" d="M155 0H290V604H676C684 604 693 604 701 604L1024 0H1181L843 626C1040 680 1165 832 1165 1047C1165 1317 975 1490 685 1490H155ZM290 726V1368H681C894 1368 1031 1244 1031 1047C1031 851 894 726 683 726Z"/><path transform="translate(99.76 0) scale(0.02891 -0.02891)" d="M745 -21C1131 -21 1402 294 1402 744C1402 1195 1131 1511 745 1511C359 1511 88 1195 88 744C88 295 359 -21 745 -21ZM745 106C450 106 223 345 223 744C223 1146 452 1384 745 1384C1038 1384 1267 1145 1267 744C1267 344 1038 106 745 106Z"/><path transform="translate(157.03 0) scale(0.02891 -0.02891)" d="M573 0H730L1278 1490H1136L784 507C751 416 709 293 653 123C596 293 555 416 522 507L163 1490H20Z"/><path transform="translate(208.76 0) scale(0.02891 -0.02891)" d="M155 0H290V604H676C684 604 693 604 701 604L1024 0H1181L843 626C1040 680 1165 832 1165 1047C1165 1317 975 1490 685 1490H155ZM290 726V1368H681C894 1368 1031 1244 1031 1047C1031 851 894 726 683 726Z"/><path transform="translate(259.34 0) scale(0.02891 -0.02891)" d="M290 1490H155V0H290Z"/><path transform="translate(286.41 0) scale(0.02891 -0.02891)" d="M753 -21C1078 -21 1304 199 1353 475H1215C1168 264 999 106 753 106C442 106 223 352 223 744C223 1136 442 1384 753 1384C1001 1384 1169 1226 1214 1013H1353C1304 1291 1078 1511 753 1511C356 1511 88 1197 88 744C88 293 356 -21 753 -21Z"/><path transform="translate(342.15 0) scale(0.02891 -0.02891)" d="M20 0H162L323 442H975L1134 0H1278L729 1490H572ZM367 564 520 983C557 1086 596 1198 651 1364C705 1198 744 1086 781 983L931 564Z"/></g></g></svg>
+        <div class="split sec-intro intro">
+          <h2 class="h-serif">One platform. Every subject. Practice that proves itself.</h2>
+          <p class="lede">Provrica turns raw material into learning you can trust. Give it a lecture, a textbook chapter or a case file and it builds the questions, marks the answers and shows its evidence, so learners revise with confidence and educators stand behind every word.</p>
+        </div>
+        <div class="split plat-body">
+          <div class="plat-stack"><svg class="plat-svg" viewBox="0 0 400 340" role="img" aria-labelledby="pl-t" xmlns="http://www.w3.org/2000/svg"><title id="pl-t">Provrica is built in three layers: content, assessment and assurance.</title><g class="lyr l1"><polygon points="20,260 200,190 380,260 200,330" fill="#0F52BA" stroke="var(--plat-bg,#D6DBE1)" stroke-width="6" stroke-linejoin="round"/></g><g class="lyr l2"><polygon points="20,190 200,120 380,190 200,260" fill="#00A896" stroke="var(--plat-bg,#D6DBE1)" stroke-width="6" stroke-linejoin="round"/></g><g class="lyr l3"><polygon points="20,120 200,50 380,120 200,190" fill="#00E5A3" stroke="var(--plat-bg,#D6DBE1)" stroke-width="6" stroke-linejoin="round"/></g></svg></div>
+          <div class="plat-table">
+            <table class="grid-table on-light">
+              <caption class="sr-only" style="position:absolute;left:-9999px">The three layers of Provrica</caption>
+              <thead><tr><th>Layer</th><th>What it does</th></tr></thead>
+              <tbody>
+                <tr><th scope="row"><span class="sw" style="background:var(--mint)"></span>Assurance</th><td>AI-written content is checked against independent sources, and qualified people sign it off before anything is badged as verified.</td></tr>
+                <tr><th scope="row"><span class="sw" style="background:var(--teal)"></span>Assessment</th><td>Written, structured and spoken answers are marked on the server against a rubric, so results are fair, consistent and tamper-proof.</td></tr>
+                <tr><th scope="row"><span class="sw" style="background:var(--blue)"></span>Content</th><td>Source material becomes questions, cards and cases with nothing skipped, every item labelled with the evidence behind it.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="plat-foot">
+          <a class="btn" href="#contact">Build on Provrica</a>
+          <a class="link-u" href="#work">See it in action: MedDex</a>
+        </div>
+        <p class="plat-note">First product on Provrica: MedDex, in live beta. For universities, professional bodies, employers and educators. More to follow.</p>
+      </div>
+    </section>
+
     <!-- How we work -->
     <section class="process" id="process">
       <div class="frame inner sec-pad">
@@ -435,7 +487,7 @@
       <div class="frame inner sec-pad">
         <div class="split intro">
           <h2 class="h-serif">A studio that builds its own platforms</h2>
-          <p class="lede">The studio that builds for clients also builds for itself. Our five products share one foundation of verified identity, trusted payments and zero-trust security, and clients get that same foundation from day one.</p>
+          <p class="lede">The studio that builds for clients also builds for itself. Our products share one foundation of verified identity, trusted payments and zero-trust security, and clients get that same foundation from day one. Our learning platform, Provrica, carries MedDex today and can carry almost any subject tomorrow.</p>
         </div>
         <figure class="plan">
           <svg class="schematic schematic-desktop" viewBox="0 0 1200 604" role="img" aria-labelledby="sd-t" xmlns="http://www.w3.org/2000/svg">
@@ -871,6 +923,7 @@
       <ul>
         <li><a href="#services">Services</a></li>
         <li><a href="#work">Work</a></li>
+        <li><a href="#provrica">Provrica</a></li>
         <li><a href="#portfolio">Products</a></li>
         <li><a href="#leadership">Leadership</a></li>
       </ul>
